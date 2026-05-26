@@ -1,0 +1,297 @@
+product_id,product_name,category,sub_category,unit_price,unit_cost,weight_kg,brand
+PRD-1001,TechPro Premium Laptop,Electronics,Laptops,1747.71,1565.95,1.52,TechPro
+PRD-1002,TechPro Standard Laptop,Electronics,Laptops,1746.17,1510.44,2.56,TechPro
+PRD-1003,TechPro Premium Laptop,Electronics,Laptops,613.97,550.73,2.58,TechPro
+PRD-1004,ByteGear Classic Laptop,Electronics,Laptops,1703.03,1447.58,2.16,ByteGear
+PRD-1005,ElectraWave Deluxe Laptop,Electronics,Laptops,936.83,780.38,2.95,ElectraWave
+PRD-1006,DigiMax Pro Series Laptop,Electronics,Laptops,1189.58,1061.11,1.7,DigiMax
+PRD-1007,NovaTech Essential Laptop,Electronics,Laptops,612.31,557.2,3.15,NovaTech
+PRD-1008,ByteGear Ultra Laptop,Electronics,Laptops,1862.47,1577.51,2.43,ByteGear
+PRD-1009,ElectraWave Essential Laptop,Electronics,Laptops,1416.07,1185.25,2.62,ElectraWave
+PRD-1010,NovaTech Deluxe Laptop,Electronics,Laptops,786.51,718.08,2.72,NovaTech
+PRD-1011,NovaTech Essential Laptop,Electronics,Laptops,1946.81,1621.69,2.07,NovaTech
+PRD-1012,ElectraWave Standard Laptop,Electronics,Laptops,1909.69,1726.36,2.02,ElectraWave
+PRD-1013,PixelForce Ultra Laptop,Electronics,Laptops,1678.19,1429.82,1.36,PixelForce
+PRD-1014,PixelForce Professional Laptop,Electronics,Laptops,1384.74,1240.73,2.26,PixelForce
+PRD-1015,NovaTech Standard Laptop,Electronics,Laptops,1654.28,1485.54,1.95,NovaTech
+PRD-1016,TechPro Classic Laptop,Electronics,Laptops,1888.15,1584.16,2.12,TechPro
+PRD-1017,TechPro Classic Laptop,Electronics,Laptops,2047.99,1767.42,2.85,TechPro
+PRD-1018,DigiMax Standard Laptop,Electronics,Laptops,1323.65,1101.28,2.68,DigiMax
+PRD-1019,NovaTech Professional Smartphone,Electronics,Smartphones,494.95,412.29,0.18,NovaTech
+PRD-1020,ByteGear Advanced Smartphone,Electronics,Smartphones,1276.39,1087.48,0.17,ByteGear
+PRD-1021,DigiMax Basic Smartphone,Electronics,Smartphones,791.22,640.1,0.24,DigiMax
+PRD-1022,DigiMax Standard Smartphone,Electronics,Smartphones,390.98,319.82,0.21,DigiMax
+PRD-1023,ElectraWave Advanced Smartphone,Electronics,Smartphones,914.07,771.48,0.18,ElectraWave
+PRD-1024,ByteGear Premium Smartphone,Electronics,Smartphones,1015.34,899.59,0.24,ByteGear
+PRD-1025,NovaTech Standard Smartphone,Electronics,Smartphones,607.21,525.24,0.17,NovaTech
+PRD-1026,TechPro Pro Series Smartphone,Electronics,Smartphones,1250.02,1085.02,0.2,TechPro
+PRD-1027,DigiMax Basic Smartphone,Electronics,Smartphones,1294.15,1030.14,0.18,DigiMax
+PRD-1028,PixelForce Basic Smartphone,Electronics,Smartphones,929.76,820.05,0.23,PixelForce
+PRD-1029,ByteGear Premium Tablet,Electronics,Tablets,658.1,553.46,0.36,ByteGear
+PRD-1030,NovaTech Ultra Tablet,Electronics,Tablets,352.53,303.53,0.58,NovaTech
+PRD-1031,TechPro Essential Tablet,Electronics,Tablets,771.12,628.46,0.79,TechPro
+PRD-1032,ByteGear Professional Tablet,Electronics,Tablets,258.13,217.35,0.57,ByteGear
+PRD-1033,NovaTech Basic Tablet,Electronics,Tablets,890.57,753.42,0.41,NovaTech
+PRD-1034,ByteGear Pro Series Tablet,Electronics,Tablets,735.39,605.23,0.5,ByteGear
+PRD-1035,PixelForce Standard Tablet,Electronics,Tablets,466.41,376.86,0.53,PixelForce
+PRD-1036,DigiMax Classic Tablet,Electronics,Tablets,203.42,178.6,0.58,DigiMax
+PRD-1037,ByteGear Classic Tablet,Electronics,Tablets,155.11,127.66,0.33,ByteGear
+PRD-1038,TechPro Premium Tablet,Electronics,Tablets,879.69,768.85,0.42,TechPro
+PRD-1039,PixelForce Elite Tablet,Electronics,Tablets,331.1,287.73,0.77,PixelForce
+PRD-1040,ByteGear Deluxe Tablet,Electronics,Tablets,550.77,449.98,0.7,ByteGear
+PRD-1041,DigiMax Essential Tablet,Electronics,Tablets,231.39,195.76,0.51,DigiMax
+PRD-1042,ElectraWave Pro Series Tablet,Electronics,Tablets,195.05,161.5,0.62,ElectraWave
+PRD-1043,TechPro Advanced Tablet,Electronics,Tablets,767.98,626.67,0.35,TechPro
+PRD-1044,DigiMax Classic Tablet,Electronics,Tablets,604.84,525.61,0.39,DigiMax
+PRD-1045,DigiMax Essential Headphone,Electronics,Headphones,215.11,105.83,0.27,DigiMax
+PRD-1046,TechPro Standard Headphone,Electronics,Headphones,448.7,223.9,0.39,TechPro
+PRD-1047,DigiMax Professional Headphone,Electronics,Headphones,199.69,121.01,0.36,DigiMax
+PRD-1048,TechPro Professional Headphone,Electronics,Headphones,188.17,85.43,0.18,TechPro
+PRD-1049,ElectraWave Ultra Headphone,Electronics,Headphones,206.66,95.68,0.4,ElectraWave
+PRD-1050,ByteGear Standard Headphone,Electronics,Headphones,330.73,232.83,0.19,ByteGear
+PRD-1051,TechPro Deluxe Headphone,Electronics,Headphones,338.01,247.42,0.19,TechPro
+PRD-1052,TechPro Deluxe Headphone,Electronics,Headphones,229.25,108.66,0.26,TechPro
+PRD-1053,TechPro Basic Headphone,Electronics,Headphones,62.65,43.48,0.28,TechPro
+PRD-1054,PixelForce Classic Headphone,Electronics,Headphones,198.59,92.94,0.27,PixelForce
+PRD-1055,ByteGear Deluxe Headphone,Electronics,Headphones,45.69,33.13,0.3,ByteGear
+PRD-1056,ByteGear Basic Headphone,Electronics,Headphones,161.88,108.78,0.3,ByteGear
+PRD-1057,NovaTech Classic Headphone,Electronics,Headphones,140.56,99.94,0.29,NovaTech
+PRD-1058,ElectraWave Compact Headphone,Electronics,Headphones,419.19,196.6,0.1,ElectraWave
+PRD-1059,ByteGear Deluxe Headphone,Electronics,Headphones,447.36,325.68,0.16,ByteGear
+PRD-1060,DigiMax Compact Monitor,Electronics,Monitors,807.27,655.5,4.85,DigiMax
+PRD-1061,DigiMax Elite Monitor,Electronics,Monitors,770.98,639.91,6.06,DigiMax
+PRD-1062,PixelForce Basic Monitor,Electronics,Monitors,135.02,110.45,4.5,PixelForce
+PRD-1063,PixelForce Essential Monitor,Electronics,Monitors,851.98,755.71,3.58,PixelForce
+PRD-1064,TechPro Pro Series Monitor,Electronics,Monitors,554.98,484.5,6.02,TechPro
+PRD-1065,PixelForce Compact Monitor,Electronics,Monitors,285.77,239.19,4.32,PixelForce
+PRD-1066,ElectraWave Ultra Monitor,Electronics,Monitors,826.11,673.28,3.46,ElectraWave
+PRD-1067,ElectraWave Ultra Monitor,Electronics,Monitors,162.95,141.28,3.65,ElectraWave
+PRD-1068,NovaTech Professional Monitor,Electronics,Monitors,699.75,591.29,5.14,NovaTech
+PRD-1069,TechPro Essential Monitor,Electronics,Monitors,186.94,151.8,7.52,TechPro
+PRD-1070,ByteGear Premium Monitor,Electronics,Monitors,771.64,649.72,3.74,ByteGear
+PRD-1071,DigiMax Premium Monitor,Electronics,Monitors,366.36,296.75,6.98,DigiMax
+PRD-1072,NovaTech Classic Accessorie,Electronics,Accessories,56.74,24.57,0.21,NovaTech
+PRD-1073,ByteGear Advanced Accessorie,Electronics,Accessories,77.17,31.87,0.47,ByteGear
+PRD-1074,DigiMax Professional Accessorie,Electronics,Accessories,77.33,30.7,0.45,DigiMax
+PRD-1075,TechPro Professional Accessorie,Electronics,Accessories,60.56,31.31,0.47,TechPro
+PRD-1076,PixelForce Pro Series Accessorie,Electronics,Accessories,65.75,35.04,0.4,PixelForce
+PRD-1077,TechPro Advanced Accessorie,Electronics,Accessories,70.05,26.97,0.15,TechPro
+PRD-1078,ElectraWave Compact Accessorie,Electronics,Accessories,30.36,12.17,0.15,ElectraWave
+PRD-1079,TechPro Standard Accessorie,Electronics,Accessories,22.52,11.67,0.44,TechPro
+PRD-1080,OakHaven Standard Desk,Furniture,Desks,491.87,367.92,40.31,OakHaven
+PRD-1081,OakHaven Premium Desk,Furniture,Desks,204.2,143.76,20.36,OakHaven
+PRD-1082,OakHaven Premium Desk,Furniture,Desks,199.13,156.32,36.86,OakHaven
+PRD-1083,OakHaven Advanced Desk,Furniture,Desks,562.53,434.84,26.56,OakHaven
+PRD-1084,PrimeSeat Classic Desk,Furniture,Desks,305.95,227.63,15.05,PrimeSeat
+PRD-1085,PrimeSeat Standard Desk,Furniture,Desks,645.18,476.79,35.12,PrimeSeat
+PRD-1086,OakHaven Advanced Desk,Furniture,Desks,171.08,128.31,24.91,OakHaven
+PRD-1087,OakHaven Standard Desk,Furniture,Desks,739.05,548.38,24.01,OakHaven
+PRD-1088,OakHaven Standard Desk,Furniture,Desks,418.13,330.32,23.87,OakHaven
+PRD-1089,UrbanLoft Classic Desk,Furniture,Desks,426.93,302.69,35.32,UrbanLoft
+PRD-1090,UrbanLoft Deluxe Desk,Furniture,Desks,535.45,422.47,40.01,UrbanLoft
+PRD-1091,OakHaven Ultra Desk,Furniture,Desks,273.43,200.15,33.2,OakHaven
+PRD-1092,ModernEdge Elite Chair,Furniture,Chairs,358.72,281.24,16.04,ModernEdge
+PRD-1093,UrbanLoft Standard Chair,Furniture,Chairs,140.73,103.01,18.76,UrbanLoft
+PRD-1094,OakHaven Essential Chair,Furniture,Chairs,588.24,407.06,19.44,OakHaven
+PRD-1095,UrbanLoft Classic Chair,Furniture,Chairs,178.89,145.26,24.73,UrbanLoft
+PRD-1096,PrimeSeat Essential Chair,Furniture,Chairs,366.8,245.39,17.79,PrimeSeat
+PRD-1097,ModernEdge Elite Chair,Furniture,Chairs,332.79,264.57,19.69,ModernEdge
+PRD-1098,CraftWood Advanced Chair,Furniture,Chairs,222.49,151.96,19.83,CraftWood
+PRD-1099,ModernEdge Premium Chair,Furniture,Chairs,429.02,284.87,10.06,ModernEdge
+PRD-1100,UrbanLoft Elite Chair,Furniture,Chairs,496.22,323.54,18.12,UrbanLoft
+PRD-1101,ModernEdge Deluxe Chair,Furniture,Chairs,586.15,391.55,15.25,ModernEdge
+PRD-1102,PrimeSeat Elite Chair,Furniture,Chairs,636.3,441.59,16.07,PrimeSeat
+PRD-1103,OakHaven Classic Chair,Furniture,Chairs,601.32,464.82,21.22,OakHaven
+PRD-1104,ModernEdge Standard Chair,Furniture,Chairs,234.94,175.03,20.13,ModernEdge
+PRD-1105,OakHaven Compact Shelving,Furniture,Shelving,145.23,100.5,7.08,OakHaven
+PRD-1106,UrbanLoft Advanced Shelving,Furniture,Shelving,257.88,169.94,5.96,UrbanLoft
+PRD-1107,ModernEdge Compact Shelving,Furniture,Shelving,212.33,152.24,8.1,ModernEdge
+PRD-1108,ModernEdge Advanced Shelving,Furniture,Shelving,321.36,219.49,15.43,ModernEdge
+PRD-1109,PrimeSeat Advanced Shelving,Furniture,Shelving,192.57,117.66,9.48,PrimeSeat
+PRD-1110,ModernEdge Advanced Shelving,Furniture,Shelving,211.0,137.78,17.0,ModernEdge
+PRD-1111,UrbanLoft Elite Shelving,Furniture,Shelving,115.05,82.03,5.44,UrbanLoft
+PRD-1112,OakHaven Standard Shelving,Furniture,Shelving,253.42,182.21,7.48,OakHaven
+PRD-1113,ModernEdge Professional Shelving,Furniture,Shelving,344.2,238.53,18.6,ModernEdge
+PRD-1114,PrimeSeat Deluxe Shelving,Furniture,Shelving,248.56,194.62,11.43,PrimeSeat
+PRD-1115,ModernEdge Professional Shelving,Furniture,Shelving,64.14,46.44,8.17,ModernEdge
+PRD-1116,OakHaven Advanced Table,Furniture,Tables,223.69,153.9,20.54,OakHaven
+PRD-1117,CraftWood Elite Table,Furniture,Tables,89.08,67.52,35.0,CraftWood
+PRD-1118,OakHaven Classic Table,Furniture,Tables,417.07,299.04,26.29,OakHaven
+PRD-1119,CraftWood Classic Table,Furniture,Tables,182.67,154.72,13.81,CraftWood
+PRD-1120,UrbanLoft Elite Table,Furniture,Tables,427.12,322.05,15.45,UrbanLoft
+PRD-1121,OakHaven Compact Table,Furniture,Tables,166.25,124.19,28.7,OakHaven
+PRD-1122,CraftWood Professional Table,Furniture,Tables,580.65,483.1,10.64,CraftWood
+PRD-1123,OakHaven Deluxe Table,Furniture,Tables,431.22,296.25,19.92,OakHaven
+PRD-1124,UrbanLoft Essential Table,Furniture,Tables,386.89,274.31,16.07,UrbanLoft
+PRD-1125,OakHaven Standard Table,Furniture,Tables,391.21,324.31,34.6,OakHaven
+PRD-1126,CraftWood Compact Table,Furniture,Tables,356.03,262.75,11.72,CraftWood
+PRD-1127,OakHaven Premium Table,Furniture,Tables,520.78,369.75,12.64,OakHaven
+PRD-1128,OakHaven Standard Table,Furniture,Tables,542.62,418.9,13.82,OakHaven
+PRD-1129,FileSmart Standard Paper,Office Supplies,Paper,15.07,8.11,2.92,FileSmart
+PRD-1130,PaperCraft Elite Paper,Office Supplies,Paper,21.86,12.11,1.71,PaperCraft
+PRD-1131,WriteWell Essential Paper,Office Supplies,Paper,15.44,9.42,3.88,WriteWell
+PRD-1132,FileSmart Deluxe Paper,Office Supplies,Paper,31.4,19.88,2.72,FileSmart
+PRD-1133,DeskMate Professional Paper,Office Supplies,Paper,23.99,15.09,1.66,DeskMate
+PRD-1134,DeskMate Deluxe Paper,Office Supplies,Paper,32.75,21.12,0.55,DeskMate
+PRD-1135,WriteWell Essential Paper,Office Supplies,Paper,13.9,8.6,3.0,WriteWell
+PRD-1136,WriteWell Pro Series Paper,Office Supplies,Paper,23.52,13.12,2.52,WriteWell
+PRD-1137,OfficePro Essential Paper,Office Supplies,Paper,16.06,9.94,1.59,OfficePro
+PRD-1138,FileSmart Compact Paper,Office Supplies,Paper,23.4,13.9,2.41,FileSmart
+PRD-1139,DeskMate Compact Pens & Writing,Office Supplies,Pens & Writing,25.19,12.14,0.11,DeskMate
+PRD-1140,OfficePro Pro Series Pens & Writing,Office Supplies,Pens & Writing,8.36,4.35,0.18,OfficePro
+PRD-1141,WriteWell Classic Pens & Writing,Office Supplies,Pens & Writing,9.14,3.92,0.23,WriteWell
+PRD-1142,FileSmart Deluxe Pens & Writing,Office Supplies,Pens & Writing,11.34,5.95,0.1,FileSmart
+PRD-1143,WriteWell Compact Pens & Writing,Office Supplies,Pens & Writing,7.92,4.32,0.18,WriteWell
+PRD-1144,DeskMate Premium Pens & Writing,Office Supplies,Pens & Writing,34.15,14.07,0.22,DeskMate
+PRD-1145,WriteWell Standard Pens & Writing,Office Supplies,Pens & Writing,30.66,13.09,0.27,WriteWell
+PRD-1146,FileSmart Ultra Pens & Writing,Office Supplies,Pens & Writing,17.49,7.7,0.1,FileSmart
+PRD-1147,OfficePro Ultra Pens & Writing,Office Supplies,Pens & Writing,33.06,14.25,0.26,OfficePro
+PRD-1148,PaperCraft Elite Pens & Writing,Office Supplies,Pens & Writing,4.44,1.74,0.06,PaperCraft
+PRD-1149,WriteWell Deluxe Pens & Writing,Office Supplies,Pens & Writing,33.32,17.63,0.11,WriteWell
+PRD-1150,FileSmart Advanced Pens & Writing,Office Supplies,Pens & Writing,22.01,7.75,0.11,FileSmart
+PRD-1151,FileSmart Advanced Pens & Writing,Office Supplies,Pens & Writing,16.87,7.41,0.27,FileSmart
+PRD-1152,PaperCraft Ultra Pens & Writing,Office Supplies,Pens & Writing,20.76,11.11,0.29,PaperCraft
+PRD-1153,OfficePro Classic Pens & Writing,Office Supplies,Pens & Writing,22.64,10.96,0.07,OfficePro
+PRD-1154,WriteWell Professional Pens & Writing,Office Supplies,Pens & Writing,20.22,10.33,0.15,WriteWell
+PRD-1155,PaperCraft Ultra Binders & Filing,Office Supplies,Binders & Filing,4.7,2.72,0.71,PaperCraft
+PRD-1156,PaperCraft Essential Binders & Filing,Office Supplies,Binders & Filing,38.74,16.23,1.62,PaperCraft
+PRD-1157,FileSmart Standard Binders & Filing,Office Supplies,Binders & Filing,44.8,26.92,0.41,FileSmart
+PRD-1158,WriteWell Standard Binders & Filing,Office Supplies,Binders & Filing,10.75,6.28,0.46,WriteWell
+PRD-1159,OfficePro Professional Binders & Filing,Office Supplies,Binders & Filing,44.22,22.15,1.68,OfficePro
+PRD-1160,DeskMate Elite Binders & Filing,Office Supplies,Binders & Filing,9.47,4.53,1.46,DeskMate
+PRD-1161,DeskMate Basic Binders & Filing,Office Supplies,Binders & Filing,31.08,16.81,1.28,DeskMate
+PRD-1162,PaperCraft Pro Series Binders & Filing,Office Supplies,Binders & Filing,19.76,11.6,0.36,PaperCraft
+PRD-1163,FileSmart Deluxe Binders & Filing,Office Supplies,Binders & Filing,52.44,20.98,1.41,FileSmart
+PRD-1164,DeskMate Deluxe Binders & Filing,Office Supplies,Binders & Filing,5.09,2.35,1.05,DeskMate
+PRD-1165,PaperCraft Ultra Binders & Filing,Office Supplies,Binders & Filing,12.44,6.27,1.34,PaperCraft
+PRD-1166,PaperCraft Essential Binders & Filing,Office Supplies,Binders & Filing,27.44,15.04,0.78,PaperCraft
+PRD-1167,OfficePro Professional Binders & Filing,Office Supplies,Binders & Filing,20.15,9.61,0.72,OfficePro
+PRD-1168,PaperCraft Basic Binders & Filing,Office Supplies,Binders & Filing,4.91,3.08,0.65,PaperCraft
+PRD-1169,OfficePro Advanced Binders & Filing,Office Supplies,Binders & Filing,47.98,21.3,0.2,OfficePro
+PRD-1170,FileSmart Elite Binders & Filing,Office Supplies,Binders & Filing,24.49,14.77,0.85,FileSmart
+PRD-1171,PaperCraft Standard Binders & Filing,Office Supplies,Binders & Filing,25.99,16.56,0.68,PaperCraft
+PRD-1172,DeskMate Elite Organizer,Office Supplies,Organizers,79.35,45.94,0.38,DeskMate
+PRD-1173,FileSmart Classic Organizer,Office Supplies,Organizers,65.49,40.73,0.34,FileSmart
+PRD-1174,PaperCraft Essential Organizer,Office Supplies,Organizers,26.2,12.84,0.61,PaperCraft
+PRD-1175,OfficePro Standard Organizer,Office Supplies,Organizers,75.4,43.35,2.23,OfficePro
+PRD-1176,FileSmart Pro Series Organizer,Office Supplies,Organizers,30.15,14.8,2.95,FileSmart
+PRD-1177,WriteWell Elite Organizer,Office Supplies,Organizers,52.65,31.8,2.79,WriteWell
+PRD-1178,FileSmart Pro Series Organizer,Office Supplies,Organizers,79.23,38.35,1.05,FileSmart
+PRD-1179,PaperCraft Compact Organizer,Office Supplies,Organizers,83.67,47.94,2.52,PaperCraft
+PRD-1180,DeskMate Pro Series Organizer,Office Supplies,Organizers,32.18,17.8,3.0,DeskMate
+PRD-1181,PaperCraft Professional Organizer,Office Supplies,Organizers,44.17,25.57,1.2,PaperCraft
+PRD-1182,ActiveWear Elite Mens Apparel,Clothing,Mens Apparel,186.91,80.93,1.48,ActiveWear
+PRD-1183,StyleCraft Deluxe Mens Apparel,Clothing,Mens Apparel,87.93,38.34,0.73,StyleCraft
+PRD-1184,ComfortFit Pro Series Mens Apparel,Clothing,Mens Apparel,104.14,43.95,0.7,ComfortFit
+PRD-1185,StyleCraft Elite Mens Apparel,Clothing,Mens Apparel,192.67,119.07,1.45,StyleCraft
+PRD-1186,ComfortFit Essential Mens Apparel,Clothing,Mens Apparel,176.35,95.23,0.88,ComfortFit
+PRD-1187,ActiveWear Premium Mens Apparel,Clothing,Mens Apparel,149.04,81.67,1.05,ActiveWear
+PRD-1188,StyleCraft Essential Mens Apparel,Clothing,Mens Apparel,103.51,42.23,0.64,StyleCraft
+PRD-1189,ActiveWear Standard Mens Apparel,Clothing,Mens Apparel,33.46,19.01,1.08,ActiveWear
+PRD-1190,ClassicLine Advanced Mens Apparel,Clothing,Mens Apparel,190.75,94.04,1.35,ClassicLine
+PRD-1191,ActiveWear Basic Mens Apparel,Clothing,Mens Apparel,25.46,16.12,1.02,ActiveWear
+PRD-1192,ComfortFit Classic Mens Apparel,Clothing,Mens Apparel,153.42,83.15,0.33,ComfortFit
+PRD-1193,UrbanThread Elite Mens Apparel,Clothing,Mens Apparel,48.95,28.15,0.24,UrbanThread
+PRD-1194,ComfortFit Premium Mens Apparel,Clothing,Mens Apparel,71.81,39.93,0.39,ComfortFit
+PRD-1195,ClassicLine Advanced Mens Apparel,Clothing,Mens Apparel,120.87,54.63,0.42,ClassicLine
+PRD-1196,UrbanThread Deluxe Mens Apparel,Clothing,Mens Apparel,175.75,87.0,0.51,UrbanThread
+PRD-1197,ClassicLine Professional Mens Apparel,Clothing,Mens Apparel,60.79,29.85,0.8,ClassicLine
+PRD-1198,UrbanThread Elite Womens Apparel,Clothing,Womens Apparel,226.28,105.67,0.36,UrbanThread
+PRD-1199,ActiveWear Compact Womens Apparel,Clothing,Womens Apparel,246.16,140.07,1.16,ActiveWear
+PRD-1200,ComfortFit Elite Womens Apparel,Clothing,Womens Apparel,213.42,127.2,0.58,ComfortFit
+PRD-1201,ActiveWear Essential Womens Apparel,Clothing,Womens Apparel,73.56,36.49,0.77,ActiveWear
+PRD-1202,ComfortFit Premium Womens Apparel,Clothing,Womens Apparel,243.93,115.13,0.47,ComfortFit
+PRD-1203,ClassicLine Standard Womens Apparel,Clothing,Womens Apparel,198.01,76.63,1.11,ClassicLine
+PRD-1204,ActiveWear Ultra Womens Apparel,Clothing,Womens Apparel,197.42,116.08,1.0,ActiveWear
+PRD-1205,StyleCraft Standard Womens Apparel,Clothing,Womens Apparel,62.73,36.51,0.96,StyleCraft
+PRD-1206,StyleCraft Standard Womens Apparel,Clothing,Womens Apparel,41.35,19.89,0.24,StyleCraft
+PRD-1207,ActiveWear Premium Womens Apparel,Clothing,Womens Apparel,152.3,68.84,0.29,ActiveWear
+PRD-1208,ComfortFit Compact Womens Apparel,Clothing,Womens Apparel,190.92,115.12,0.33,ComfortFit
+PRD-1209,ClassicLine Compact Womens Apparel,Clothing,Womens Apparel,141.1,56.86,1.03,ClassicLine
+PRD-1210,ComfortFit Elite Womens Apparel,Clothing,Womens Apparel,241.5,137.66,1.07,ComfortFit
+PRD-1211,UrbanThread Elite Womens Apparel,Clothing,Womens Apparel,240.47,147.17,1.17,UrbanThread
+PRD-1212,ActiveWear Basic Womens Apparel,Clothing,Womens Apparel,103.13,45.07,0.21,ActiveWear
+PRD-1213,ClassicLine Essential Womens Apparel,Clothing,Womens Apparel,123.6,57.84,0.87,ClassicLine
+PRD-1214,ClassicLine Advanced Womens Apparel,Clothing,Womens Apparel,208.16,82.43,0.31,ClassicLine
+PRD-1215,StyleCraft Elite Womens Apparel,Clothing,Womens Apparel,24.76,10.18,0.76,StyleCraft
+PRD-1216,StyleCraft Standard Footwear,Clothing,Footwear,39.11,19.32,1.68,StyleCraft
+PRD-1217,ComfortFit Standard Footwear,Clothing,Footwear,94.33,62.73,1.73,ComfortFit
+PRD-1218,ComfortFit Elite Footwear,Clothing,Footwear,47.58,30.5,1.2,ComfortFit
+PRD-1219,ActiveWear Elite Footwear,Clothing,Footwear,88.36,40.91,1.41,ActiveWear
+PRD-1220,ClassicLine Advanced Footwear,Clothing,Footwear,122.97,63.7,1.65,ClassicLine
+PRD-1221,UrbanThread Elite Footwear,Clothing,Footwear,127.5,59.29,0.86,UrbanThread
+PRD-1222,ComfortFit Classic Footwear,Clothing,Footwear,99.94,46.17,1.61,ComfortFit
+PRD-1223,UrbanThread Standard Footwear,Clothing,Footwear,87.77,41.69,1.34,UrbanThread
+PRD-1224,UrbanThread Advanced Footwear,Clothing,Footwear,73.14,33.5,1.73,UrbanThread
+PRD-1225,ActiveWear Essential Footwear,Clothing,Footwear,135.04,72.92,1.28,ActiveWear
+PRD-1226,UrbanThread Premium Footwear,Clothing,Footwear,154.89,98.97,0.66,UrbanThread
+PRD-1227,ClassicLine Classic Footwear,Clothing,Footwear,39.98,20.35,0.77,ClassicLine
+PRD-1228,StyleCraft Classic Footwear,Clothing,Footwear,81.57,54.08,1.67,StyleCraft
+PRD-1229,UrbanThread Ultra Footwear,Clothing,Footwear,166.34,110.45,0.67,UrbanThread
+PRD-1230,ComfortFit Professional Footwear,Clothing,Footwear,46.59,22.5,0.67,ComfortFit
+PRD-1231,ComfortFit Classic Footwear,Clothing,Footwear,123.22,85.76,0.84,ComfortFit
+PRD-1232,StyleCraft Pro Series Footwear,Clothing,Footwear,96.35,64.75,0.58,StyleCraft
+PRD-1233,ComfortFit Basic Accessorie,Clothing,Accessories,50.56,22.09,0.15,ComfortFit
+PRD-1234,ClassicLine Premium Accessorie,Clothing,Accessories,59.91,19.35,0.35,ClassicLine
+PRD-1235,ComfortFit Elite Accessorie,Clothing,Accessories,54.03,29.28,0.5,ComfortFit
+PRD-1236,ActiveWear Advanced Accessorie,Clothing,Accessories,57.03,24.35,0.46,ActiveWear
+PRD-1237,UrbanThread Essential Accessorie,Clothing,Accessories,31.55,16.19,0.11,UrbanThread
+PRD-1238,ClassicLine Standard Accessorie,Clothing,Accessories,49.98,18.59,0.22,ClassicLine
+PRD-1239,ClassicLine Basic Accessorie,Clothing,Accessories,29.64,12.57,0.24,ClassicLine
+PRD-1240,UrbanThread Standard Accessorie,Clothing,Accessories,54.56,19.53,0.37,UrbanThread
+PRD-1241,StyleCraft Advanced Accessorie,Clothing,Accessories,40.61,20.02,0.2,StyleCraft
+PRD-1242,ActiveWear Advanced Accessorie,Clothing,Accessories,38.12,20.05,0.24,ActiveWear
+PRD-1243,ComfortFit Compact Accessorie,Clothing,Accessories,75.75,28.63,0.26,ComfortFit
+PRD-1244,UrbanThread Essential Accessorie,Clothing,Accessories,15.53,8.17,0.38,UrbanThread
+PRD-1245,StyleCraft Basic Accessorie,Clothing,Accessories,13.2,4.11,0.3,StyleCraft
+PRD-1246,UrbanThread Advanced Accessorie,Clothing,Accessories,33.75,12.96,0.39,UrbanThread
+PRD-1247,UrbanThread Ultra Accessorie,Clothing,Accessories,51.03,23.58,0.31,UrbanThread
+PRD-1248,KitchenAid Pro Standard Cookware,Home & Kitchen,Cookware,151.94,81.74,2.08,KitchenAid Pro
+PRD-1249,CookMaster Compact Cookware,Home & Kitchen,Cookware,47.63,32.39,1.52,CookMaster
+PRD-1250,NestWell Basic Cookware,Home & Kitchen,Cookware,291.77,159.01,3.26,NestWell
+PRD-1251,CookMaster Premium Cookware,Home & Kitchen,Cookware,187.95,110.14,3.62,CookMaster
+PRD-1252,HomeChef Professional Cookware,Home & Kitchen,Cookware,92.61,51.77,4.65,HomeChef
+PRD-1253,CasaLux Premium Cookware,Home & Kitchen,Cookware,66.52,47.5,3.46,CasaLux
+PRD-1254,HomeChef Professional Cookware,Home & Kitchen,Cookware,225.44,114.3,0.91,HomeChef
+PRD-1255,CookMaster Classic Cookware,Home & Kitchen,Cookware,121.84,77.61,1.21,CookMaster
+PRD-1256,CasaLux Pro Series Cookware,Home & Kitchen,Cookware,107.12,55.17,3.18,CasaLux
+PRD-1257,HomeChef Professional Cookware,Home & Kitchen,Cookware,59.7,35.58,3.53,HomeChef
+PRD-1258,CasaLux Elite Cookware,Home & Kitchen,Cookware,202.99,127.68,2.49,CasaLux
+PRD-1259,KitchenAid Pro Basic Small Appliance,Home & Kitchen,Small Appliances,67.57,51.62,2.98,KitchenAid Pro
+PRD-1260,CookMaster Elite Small Appliance,Home & Kitchen,Small Appliances,222.07,174.99,2.54,CookMaster
+PRD-1261,CookMaster Premium Small Appliance,Home & Kitchen,Small Appliances,27.87,22.02,2.48,CookMaster
+PRD-1262,KitchenAid Pro Ultra Small Appliance,Home & Kitchen,Small Appliances,133.25,110.06,4.48,KitchenAid Pro
+PRD-1263,NestWell Professional Small Appliance,Home & Kitchen,Small Appliances,73.32,54.48,2.61,NestWell
+PRD-1264,CookMaster Standard Small Appliance,Home & Kitchen,Small Appliances,326.52,272.97,7.03,CookMaster
+PRD-1265,HomeChef Advanced Small Appliance,Home & Kitchen,Small Appliances,32.01,21.32,7.03,HomeChef
+PRD-1266,CookMaster Advanced Small Appliance,Home & Kitchen,Small Appliances,239.45,169.53,3.92,CookMaster
+PRD-1267,HomeChef Advanced Small Appliance,Home & Kitchen,Small Appliances,32.8,25.75,6.61,HomeChef
+PRD-1268,CookMaster Elite Small Appliance,Home & Kitchen,Small Appliances,336.18,223.9,1.62,CookMaster
+PRD-1269,HomeChef Classic Small Appliance,Home & Kitchen,Small Appliances,187.94,144.71,1.55,HomeChef
+PRD-1270,CasaLux Pro Series Small Appliance,Home & Kitchen,Small Appliances,151.98,119.0,2.18,CasaLux
+PRD-1271,HomeChef Basic Storage,Home & Kitchen,Storage,49.31,23.13,1.24,HomeChef
+PRD-1272,KitchenAid Pro Classic Storage,Home & Kitchen,Storage,16.33,9.78,0.77,KitchenAid Pro
+PRD-1273,KitchenAid Pro Standard Storage,Home & Kitchen,Storage,14.1,6.49,2.0,KitchenAid Pro
+PRD-1274,NestWell Deluxe Storage,Home & Kitchen,Storage,69.55,38.95,2.8,NestWell
+PRD-1275,CookMaster Standard Storage,Home & Kitchen,Storage,59.46,31.22,2.63,CookMaster
+PRD-1276,CasaLux Professional Storage,Home & Kitchen,Storage,43.62,24.25,2.0,CasaLux
+PRD-1277,CasaLux Deluxe Storage,Home & Kitchen,Storage,12.55,6.89,1.14,CasaLux
+PRD-1278,NestWell Premium Storage,Home & Kitchen,Storage,12.61,6.1,0.51,NestWell
+PRD-1279,HomeChef Deluxe Storage,Home & Kitchen,Storage,56.12,32.16,1.87,HomeChef
+PRD-1280,HomeChef Elite Storage,Home & Kitchen,Storage,81.63,43.75,0.81,HomeChef
+PRD-1281,CookMaster Elite Storage,Home & Kitchen,Storage,48.61,22.26,1.52,CookMaster
+PRD-1282,CasaLux Pro Series Storage,Home & Kitchen,Storage,14.83,7.73,0.41,CasaLux
+PRD-1283,NestWell Elite Storage,Home & Kitchen,Storage,50.45,26.64,1.28,NestWell
+PRD-1284,CasaLux Advanced Storage,Home & Kitchen,Storage,41.11,23.93,1.91,CasaLux
+PRD-1285,CasaLux Essential Storage,Home & Kitchen,Storage,34.7,18.67,1.34,CasaLux
+PRD-1286,CasaLux Pro Series Storage,Home & Kitchen,Storage,76.98,35.18,1.93,CasaLux
+PRD-1287,CasaLux Essential Decor,Home & Kitchen,Decor,91.84,51.89,1.53,CasaLux
+PRD-1288,NestWell Professional Decor,Home & Kitchen,Decor,93.52,34.13,1.38,NestWell
+PRD-1289,NestWell Standard Decor,Home & Kitchen,Decor,120.46,47.82,2.75,NestWell
+PRD-1290,CookMaster Essential Decor,Home & Kitchen,Decor,100.51,49.65,1.57,CookMaster
+PRD-1291,CasaLux Ultra Decor,Home & Kitchen,Decor,36.7,20.04,3.8,CasaLux
+PRD-1292,NestWell Classic Decor,Home & Kitchen,Decor,43.04,24.36,0.49,NestWell
+PRD-1293,HomeChef Basic Decor,Home & Kitchen,Decor,117.61,45.99,3.56,HomeChef
+PRD-1294,HomeChef Standard Decor,Home & Kitchen,Decor,58.14,23.72,0.7,HomeChef
+PRD-1295,NestWell Professional Decor,Home & Kitchen,Decor,34.23,13.42,3.13,NestWell
+PRD-1296,KitchenAid Pro Pro Series Decor,Home & Kitchen,Decor,71.96,35.76,2.77,KitchenAid Pro
